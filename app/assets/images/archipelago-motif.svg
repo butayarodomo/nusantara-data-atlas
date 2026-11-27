@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120" aria-hidden="true">
+  <g fill="none" stroke="#3478B8" stroke-opacity="0.16" stroke-width="1">
+    <path d="M0 60 H320"/>
+    <path d="M0 30 H320" stroke-dasharray="3 4"/>
+    <path d="M0 90 H320" stroke-dasharray="3 4"/>
+    <path d="M80 0 V120" stroke-dasharray="3 4"/>
+    <path d="M160 0 V120"/>
+    <path d="M240 0 V120" stroke-dasharray="3 4"/>
+  </g>
+  <g fill="#D5A64A" fill-opacity="0.24">
+    <circle cx="38" cy="48" r="4"/>
+    <circle cx="62" cy="64" r="4.5"/>
+    <circle cx="104" cy="82" r="5"/>
+    <circle cx="136" cy="84" r="4"/>
+    <circle cx="152" cy="44" r="5.5"/>
+    <circle cx="198" cy="54" r="4.5"/>
+    <circle cx="236" cy="60" r="3.5"/>
+    <circle cx="282" cy="70" r="5"/>
+  </g>
+</svg>

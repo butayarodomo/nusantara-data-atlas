@@ -1,0 +1,6 @@
+[
+  { "file": "desktop-overview.png", "path": "#/overview", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "desktop-economy.png", "path": "#/economy", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "desktop-explorer.png", "path": "#/explorer", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "mobile-overview.png", "path": "#/overview", "viewport": { "width": 390, "height": 844 } }
+]

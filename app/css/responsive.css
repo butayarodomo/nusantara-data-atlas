@@ -1,0 +1,135 @@
+/* Nusantara Data Atlas — Responsive Breakpoints (<1024px, <=768px, <=480px) */
+
+@media (max-width: 1023px) {
+  .menu-toggle-btn {
+    display: inline-flex;
+  }
+
+  .app-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: min(300px, 84vw);
+    height: 100vh;
+    z-index: 300;
+    transform: translateX(-105%);
+    transition: transform 200ms ease;
+    box-shadow: var(--shadow-lg);
+    padding-top: 14px;
+  }
+
+  .site-sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-drawer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8px 10px;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .sidebar-backdrop.is-visible {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 18, 29, 0.56);
+    z-index: 250;
+  }
+
+  .site-main {
+    padding: 20px 18px 40px;
+  }
+
+  .regional-workspace,
+  .explorer-layout,
+  .hero-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .header-inner {
+    flex-wrap: wrap;
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .brand-subtitle {
+    display: none;
+  }
+
+  .header-search {
+    order: 3;
+    flex: 1 1 100%;
+    max-width: none;
+    margin-left: 0;
+  }
+
+  .header-actions {
+    margin-left: auto;
+  }
+
+  .stories-grid,
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .kpi-grid {
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  }
+
+  .hero-banner {
+    padding: 20px 18px;
+  }
+
+  .site-footer {
+    padding: 18px 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-main {
+    padding: 16px 12px 32px;
+  }
+
+  .brand-title {
+    font-size: 1rem;
+  }
+
+  .icon-btn .btn-label {
+    display: none;
+  }
+
+  .kpi-grid,
+  .kpi-grid-compact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .chart-card,
+  .panel-card,
+  .story-card,
+  .filter-bar {
+    padding: 14px;
+  }
+
+  .filter-group {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+  }
+
+  .hero-title {
+    font-size: 1.55rem;
+  }
+}
